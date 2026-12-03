@@ -398,3 +398,7 @@ stock for that part if there is any doubt.
 - Drill hole tearout at top surface (especially cheap sheathing) - solution needed
   - Untested idea: down-cut spiral (SpeTool W04013) instead of a drill; down-shear
     should press the top fibres rather than lift them
+
+## License
+
+MIT, except `shopbot-table-axes.png`, which is © 2015 ShopBot Tools, Inc. (from the ShopBot User Guide) and is not covered.
